@@ -4,5 +4,15 @@ I find the hourglass quite inspiring. Unlike other clocks, it allows you to see 
 And the time zones clock displays time across geography, resembling a scene from the universe. In the cosmos, all planets rotate in their own orbits and at different speeds, experiencing time differently. But from outer space, you can see them all at once. Its display is like observing the Earth from outer space, allowing you to grasp the time changes in different countries and regions in one glance.  
 <img width="272" alt="截屏2024-10-03 23 00 43" src="https://github.com/user-attachments/assets/36f3ff7d-426a-4a9d-b22d-18166b9b98f9">.    
   
-Some way to present time of changing:
+Some ways to present time of change:  
+1. snowball.   
+60 small snowballs collected together as a huge rabbit snowball, and each second pass by, one snowball fell down.  
+
+    Steps：  
+    balls or particles clinged together.  
+    
+
+
+  
+
 ![IMG_1162](https://github.com/user-attachments/assets/18995128-cd32-4677-bc11-ba5aa5355e3f)
