@@ -7,9 +7,15 @@ And the time zones clock displays time across geography, resembling a scene from
 Some ways to present time of change:  
 1. snowball.   
 60 small snowballs collected together as a huge rabbit snowball, and each second pass by, one snowball fell down.  
+2. a little cloud in the sky, and as time goes by, the cloud gradually fade away.
 
-    Steps：  
-    balls or particles clinged together.  
+3. a bleeding clock, pretty much fits the Halloween style.
+
+4. a tree growing up from one branch, two, three,……60 branches.
+
+5. time of waiting？like a Spiral up and down?
+
+6. a clock in a Ferris wheel shape, also there are passengers on and off.
     
 
 
