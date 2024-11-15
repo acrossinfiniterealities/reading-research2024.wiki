@@ -1,4 +1,4 @@
-The introduction starts with the author’s Junk Piles and Rural Lessons from childhood, where rural life demands people grapple with the malfunction and breakdown of technology. Says in the book ”My childhood showed me that working with old and seemingly worthless objects could unlock opportunities for creative freedom And then divided into two parts, “A History of Electronic Art in the Twentieth Century” and “A Definition of DIY: Do + It + Yourself”.
+The introduction starts with the author’s **Junk Piles and Rural Lessons** from childhood, where rural life demands people grapple with the malfunction and breakdown of technology. Says in the book ”My childhood showed me that working with old and seemingly worthless objects could unlock opportunities for creative freedom. And then divided into two parts, “A History of Electronic Art in the Twentieth Century” and “A Definition of DIY: Do + It + Yourself”.
 
 **A History of Electronic Art in the Twentieth Century**  
 “Artists gravitate to materials and techniques as soon as they are available—whether paint, sculptural materials, or imaging technologies. There have always been “emerging media” artists who seek out avant-garde materials to expand or redefine their work. As an extension of this experimentation, artists creatively enjoy a century-old history of embracing electricity. ”
@@ -24,3 +24,7 @@ One appealing aspect of DIY is that the object or activity can be nearly anythin
 “Doing” is an embodied activity where hands and mind work together to manipulate physical materials. The built objects often bear the marks of nonstandard, manual, and nonprofessional approaches to building artifacts. 
 
 But mostly DIY is driven by a lack of resources and the love of making things, and as a result, DIY projects often bear the visual marks of how they were built or cobbled together—and the process itself is important.
+![IMG_6373](https://github.com/user-attachments/assets/78ed5f9e-45be-4411-a4a8-a429dc907349)
+![IMG_6376](https://github.com/user-attachments/assets/f678a968-2ac2-4903-9633-a2de5f51407c)
+![IMG_6378](https://github.com/user-attachments/assets/66c93a27-c984-4f21-b2db-8c7d07397c16)
+
