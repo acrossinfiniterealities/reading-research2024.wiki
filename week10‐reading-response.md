@@ -9,7 +9,7 @@ I believe that the development of art is always closely tied to technological ad
 <img width="287" alt="Screenshot 2024-11-14 at 5 01 05 PM" src="https://github.com/user-attachments/assets/c058fd0e-8f3d-433f-8774-b10a06b377f9">
 .   
 
-This brings to mind the work of Chinese contemporary artist Xu Bing, who, since February this year, launched the *Xu Bing Space Art Residency Program*, collecting works by artists inspired by the universe. The advancement of space technology offers creators a brand-new means of artistic expression and space for contemplation, liberating imagination from the constraints of gravity.https://www.xubing.com/en/work/details/718?year=2024&type=year    
+This brings to mind the work of Chinese contemporary artist Xu Bing, who, since February this year, launched the *Xu Bing Space Art Residency Program*, collecting works by artists inspired by the universe. He launched a satellite into outer space and attempt to build a dialogue between space technology and contemporary art. The advancement of space technology offers creators a brand-new means of artistic expression and space for contemplation, liberating imagination from the constraints of gravity.https://www.xubing.com/en/work/details/718?year=2024&type=year    
  
 <img width="783" alt="Screenshot 2024-11-14 at 6 04 10 PM" src="https://github.com/user-attachments/assets/16bab348-c64d-455e-ac61-518f72f1e7c1">
 
