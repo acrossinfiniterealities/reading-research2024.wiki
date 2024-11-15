@@ -26,6 +26,9 @@ One appealing aspect of DIY is that the object or activity can be nearly anythin
 But mostly DIY is driven by a lack of resources and the love of making things, and as a result, DIY projects often bear the visual marks of how they were built or cobbled together—and the process itself is important.
 
 ![IMG_6376](https://github.com/user-attachments/assets/f678a968-2ac2-4903-9633-a2de5f51407c)
+![IMG_6375](https://github.com/user-attachments/assets/6b5a0898-df87-4932-b8e9-41f8255bea7d)
 ![IMG_6373](https://github.com/user-attachments/assets/78ed5f9e-45be-4411-a4a8-a429dc907349)
 ![IMG_6378](https://github.com/user-attachments/assets/66c93a27-c984-4f21-b2db-8c7d07397c16)
+  
+
 
